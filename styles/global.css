@@ -22,3 +22,8 @@
   --paragraph: 600 1rem/0.83 var(--ff);
   --link: 600 0.875rem/0.66 var(--ff);
 }
+
+body {
+  background-color: var(--background-primary);
+  font-family: var(--ff);
+}

@@ -1,17 +1,35 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Style -->
-   <link rel="stylesheet" href="styles/index.css">
+  <link rel="stylesheet" href="styles/index.css">
   <!-- Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
   <title>Lista de Compras</title>
 </head>
+
 <body>
-  
+  <div id="app" class="container">
+    <header>
+      <img class="hidden" src="assets/logo.png" alt="Logo do site quicklist">
+    </header>
+
+    <main>
+      <h1>Compras da semana</h1>
+      
+      <div class="input-new-item">
+        <input type="text" name="new-item" id="new-item" placeholder="Adicione um novo item">
+        <button>Adicionar item</button>
+      </div>
+    </main>
+  </div>
 </body>
+
 </html>

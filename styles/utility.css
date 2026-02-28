@@ -1,0 +1,26 @@
+.container {
+  --max-width: 390px;
+  width: min(var(--max-width), 100% - 2rem * 2);
+  margin-inline: auto;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (width >=80em) {
+  .container {
+    --max-width: 80em - calc(23.125rem * 2);
+
+    & header {
+      text-align: center;
+    }
+
+    & .hidden {
+      display: initial;
+      width: 9.7194rem;
+      height: 2.5rem;
+      margin: 1.5625rem 0 0;
+    }
+  }
+}

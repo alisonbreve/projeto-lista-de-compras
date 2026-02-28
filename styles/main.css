@@ -1,0 +1,53 @@
+h1 {
+  margin-block: 1rem 2.75rem;
+}
+
+.input-new-item {
+  display: grid;
+  gap: 1rem;
+
+  & input {
+    font-family: var(--input);
+    padding: 0.6875rem 1.125rem;
+    border-radius: 0.75rem;
+    color: var(--content-tertiary);
+    background-color: var(--background-secondary);
+    border: 2px solid var(--border-primary);
+
+    &::placeholder {
+      font-family: var(--input);
+      color: var(--content-tertiary);
+    }
+  }
+
+  & button {
+    font-family: var(--label);
+    padding: 0.75rem 6.6875rem;
+    border-radius: 0.75rem;
+    border: none;
+    background-color: var(--color-brand);
+    color: #fff;
+  }
+}
+
+@media (width >= 80em) {
+  h1 {
+    margin-top: 3.875rem;
+  }
+
+  .input-new-item {
+    display: flex;
+
+    & input {
+      width: 28.1875rem;
+      height: 2.75rem;
+      padding: 0.6875rem 1.125rem;
+    }
+
+    & button {
+      width: 10rem;
+      height: 2.75rem;
+      padding: 0;
+    }
+  }
+}
