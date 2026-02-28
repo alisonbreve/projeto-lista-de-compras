@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --background-primary: #F4F5FB;
+  --background-secondary: #FFFFFF;
+  --color-brand: #CA3884;
+  --color-brand-hover: #A52C6B;
+  --color-danger: #C93847;
+  --content-primary: #080B12;
+  --content-secondary: #374151;
+  --content-tertiary: #9CA3AF;
+  --border-primary: #D1D5DB;
+  --border-hover: #B9C2D0;
+
+  --ff: "Inter", sans-serif;
+  --title: 800 1.5rem/1.33 var(--ff);
+  --label: 400 1rem/0.83 var(--ff);
+  --paragraph: 600 1rem/0.83 var(--ff);
+  --link: 600 0.875rem/0.66 var(--ff);
+}
