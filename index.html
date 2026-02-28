@@ -23,13 +23,32 @@
 
     <main>
       <h1>Compras da semana</h1>
-      
+
       <div class="input-new-item">
         <input type="text" name="new-item" id="new-item" placeholder="Adicione um novo item">
         <button>Adicionar item</button>
       </div>
+
+      <div class="list-items">
+        <ul>
+          <li>
+            <div class="item">
+              <input type="checkbox">
+              <p>Pão de forma</p>
+            </div>
+            <img src="assets/icons/remove.svg" alt="Ícone de lexeira">
+          </li>
+        </ul>
+      </div>
+
+      <div class="alert alert-hidden">
+        <div>
+          <img src="assets/icons/warning-circle-filled.svg" alt="">
+          <p>O item foi removido da lista</p>
+        </div>
+        <img src="assets/icons/delete.svg" alt="">
+      </div>
     </main>
   </div>
 </body>
-
 </html>
