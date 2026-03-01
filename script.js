@@ -7,7 +7,7 @@ button.addEventListener('click', () => {
   const li = document.createElement('li')
 
   const div = document.createElement('div')
-  div.classList.add('item')
+  div.classList.add('item') 
 
   const checkbox = document.createElement('input')
   checkbox.type = 'checkbox'
